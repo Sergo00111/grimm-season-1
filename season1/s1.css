@@ -1,0 +1,84 @@
+.header{
+    background: #007c4c91;
+    backdrop-filter: blur(10px) ;
+    color: white;
+    width: 100%;
+    position: fixed;
+    left: 0;
+    top: 0;
+    text-align: center;
+
+
+}   
+
+.osnova{
+    background: #00502f9f;
+    width: auto;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 90px;
+
+}
+body{
+    background-image: url(https://avatars.mds.yandex.net/i?id=ffbdf9b5fd296795d5bed3481191672e_l-9390856-images-thumbs&n=13);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    }
+
+ .container{
+    display: block;
+    gap: 5%;
+}
+
+
+.video-card1-1 {
+    display: block;
+    width: 300px;
+    text-decoration: none;
+    color: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.3s;
+    margin:  20px auto auto auto;
+    
+}
+
+.video-card1-1:hover{
+transform: translateY(-5px);
+}
+
+
+.video-card1-1 img{
+   width: 100%;
+   height: 200px;
+   object-fit: cover;
+   display: block;
+}
+.video-title{
+    padding: 10px;
+    text-align: center;
+    background: #00442b ;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+
+img{
+    width: 100%;
+    height: auto;
+    min-width: 100%;
+    display: block;
+}
+
+.s1text{
+    padding: 5px;
+    text-align: center;
+    background: #00442b ;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    color: white;
+    font-size: 10px;
+}
+
